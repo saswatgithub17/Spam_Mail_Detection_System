@@ -1,0 +1,5 @@
+*.tar.bz2
+easy_ham/
+spam/
+__pycache__/
+*.json
